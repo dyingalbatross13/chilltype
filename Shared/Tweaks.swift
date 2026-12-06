@@ -1,7 +1,7 @@
 import Foundation
 
-/// Function-style developer tweaks: `key = value` lines, same names as Function where they mean
-/// the same thing, so a Function tweaks export can be pasted in. Shared by the app and keyboard
+/// Swipe tweaks: `key = value` lines
+/// the same thing, so a tweaks export can be pasted in. Shared by the app and keyboard
 /// through the App Group. Portrait and dark only: `@landscape` / `@light` lines are ignored.
 /// ponytail: numbers and on/off only; colours, easing names and animation keys are skipped.
 enum Tweaks {
@@ -71,7 +71,7 @@ enum Tweaks {
 }
 
 #if DEBUG
-/// Self-check: Function lines parse, landscape and colours are dropped.
+/// Self-check: lines parse, landscape and colours are dropped.
 enum TweaksCheck {
     static func run() {
         let p = Tweaks.parse("# x\nkeyboard.rowHeight@portrait = 56\nkeyboard.rowHeight@landscape = 40\ndisc.background = on\ncolors.returnKey@dark = #0091FFFF")
