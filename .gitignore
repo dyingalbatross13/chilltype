@@ -1,0 +1,6 @@
+build/
+dl/
+*.ipa
+Sucheng.xcodeproj/
+.DS_Store
+xcuserdata/
