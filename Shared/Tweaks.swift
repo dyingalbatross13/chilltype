@@ -5,7 +5,7 @@ import Foundation
 /// through the App Group. Portrait and dark only: `@landscape` / `@light` lines are ignored.
 /// ponytail: numbers and on/off only; colours, easing names and animation keys are skipped.
 enum Tweaks {
-    /// Defaults = Function 1.4.0 values on iPhone, plus 速成-only keys.
+    /// Better swipe and 速成 keyboard on IOS
     static let defaults: [String: Double] = [
         "bar.height": 36, "bar.gap": 11,
         "disc.size": 36, "disc.glyphSize": 16, "disc.background": 1,
