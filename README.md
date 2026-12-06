@@ -9,7 +9,7 @@ Dark, Function-style design. Everything runs on the phone.
 - Emoji panel, numbers and symbols.
 - Voice: Cantonese / 中英夾雜 with SenseVoice through sherpa-onnx, in the app
   (the model is too big for a keyboard). The model is downloaded at first setup.
-- Tweaks: Advanced › Tweaks takes Function-style `key = value` lines.
+- Tweaks: Advanced › Tweaks takes hex-style `key = value` lines.
 
 ## Build
 
